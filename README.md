@@ -54,15 +54,6 @@ Taste Therapy is a food blogging website developed using WordPress. It is design
 - MySQL
 - Local WordPress installation
 
-## Installation & Setup
-
-1. Install XAMPP and start Apache and MySQL.
-2. Install WordPress locally.
-3. Import the provided project database into phpMyAdmin.
-4. Place the WordPress project files in the XAMPP `htdocs` directory.
-5. Update the database configuration in `wp-config.php`.
-6. Open the local WordPress website in your browser.
-
 ## Project Purpose
 
 This project was developed to gain practical experience in WordPress website development, theme customization, website design and content management.
