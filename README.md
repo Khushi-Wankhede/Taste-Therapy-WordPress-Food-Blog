@@ -18,6 +18,9 @@ Taste Therapy is a food blogging website developed using WordPress. It is design
 ### Individual Recipe
 ![Recipe Details](screenshots/recipe-detail.png)
 
+### Recipe Details
+![Recipe Details](screenshots/recipe-detail.png)
+
 ### Contact Page
 ![Contact](screenshots/contact.png)
 
